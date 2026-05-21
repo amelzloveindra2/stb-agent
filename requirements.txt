@@ -1,0 +1,12 @@
+# STB Agent - Dependencies
+# All core features work with stdlib only
+# Optional dependencies for enhanced features:
+
+# TTS (optional)
+# piper-tts
+
+# Web features (optional, for weather/scraper/rss)
+# requests
+# feedparser
+
+# No mandatory pip installs needed for core features
